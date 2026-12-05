@@ -1,0 +1,30 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+---
+
+<MainLayout title="Residents" description="Find community resources, forms, and useful information for KS7-7A residents.">
+	<section class="page-intro">
+		<div class="container">
+			<p class="eyebrow">For our neighbors</p>
+			<h1>Resident resources</h1>
+			<p class="page-intro__lead">A helpful place to find community information, useful forms, and resources for life in KS7-7A.</p>
+		</div>
+	</section>
+	<section class="section">
+		<div class="container">
+			<SectionTitle eyebrow="Your community, at a glance" title="Resources for residents" description="We’re building a helpful library of verified community information. More details will be added as they are confirmed." />
+			<div class="resource-grid">
+				<article class="resource-card"><span class="resource-card__icon" aria-hidden="true">⌂</span><p class="eyebrow">Community</p><h2>HOA information</h2><p>Find homeowners association contacts, policies, and important community information.</p><span class="resource-card__status">Details coming soon</span></article>
+				<article class="resource-card"><span class="resource-card__icon" aria-hidden="true">▤</span><p class="eyebrow">Forms &amp; documents</p><h2>Useful documents</h2><p>Access community forms and documents when they become available.</p><span class="resource-card__status">Documents coming soon</span></article>
+				<article class="resource-card"><span class="resource-card__icon" aria-hidden="true">♧</span><p class="eyebrow">Stay informed</p><h2>Notices &amp; updates</h2><p>Keep up with neighborhood news, safety information, and community events.</p><a class="resource-card__link" href="/news/">Browse announcements <span aria-hidden="true">→</span></a></article>
+			</div>
+		</div>
+	</section>
+	<section class="section section--soft">
+		<div class="container residents-note">
+			<div><p class="eyebrow">Privacy matters</p><h2>Resident details stay private.</h2><p>This public site does not display a resident directory. If a private directory is needed, access and privacy requirements should be confirmed with the HOA first.</p></div>
+			<a class="button button--green" href="/contact/">Ask a question <span aria-hidden="true">→</span></a>
+		</div>
+	</section>
+</MainLayout>

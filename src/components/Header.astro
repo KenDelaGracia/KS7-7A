@@ -1,0 +1,36 @@
+---
+const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const links = [
+	{ label: 'Home', href: '/' },
+	{ label: 'About', href: '/about/' },
+	{ label: 'News', href: '/news/' },
+	{ label: 'Gallery', href: '/gallery/' },
+	{ label: 'Residents', href: '/residents/' },
+	{ label: 'Contact', href: '/contact/' },
+];
+---
+
+<header class="site-header">
+	<div class="container header-inner">
+		<a class="brand" href="/" aria-label="KS7-7A home">
+			<span class="brand-mark" aria-hidden="true">
+				<svg viewBox="0 0 42 42" fill="none">
+					<path d="M21 36V17" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+					<path d="M21 24C10 24 6 18 7 8c9-1 16 3 16 13" fill="currentColor" opacity=".22" />
+					<path d="M21 24C32 24 36 18 35 8c-9-1-16 3-16 13" fill="currentColor" opacity=".42" />
+					<path d="M21 24C10 24 6 18 7 8c9-1 16 3 16 13M21 24C32 24 36 18 35 8c-9-1-16 3-16 13" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+					<path d="M13 36h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+				</svg>
+			</span>
+			<span class="brand-text"><strong>KS7-7A</strong><small>Community</small></span>
+		</a>
+		<nav class="main-nav" aria-label="Main navigation">
+			{links.map(({ label, href }) => (
+				<a href={href} aria-current={currentPath === href.replace(/\/$/, '') || (href === '/' && currentPath === '/') ? 'page' : undefined}>
+					{label}
+				</a>
+			))}
+		</nav>
+		<a class="header-cta" href="/contact/">Connect with us <span aria-hidden="true">↗</span></a>
+	</div>
+</header>

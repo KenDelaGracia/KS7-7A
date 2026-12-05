@@ -1,0 +1,33 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+---
+
+<MainLayout title="Contact" description="Find out how to contact the KS7-7A community and homeowners association.">
+	<section class="page-intro">
+		<div class="container">
+			<p class="eyebrow">We’re here to help</p>
+			<h1>Get in touch</h1>
+			<p class="page-intro__lead">Have a question, a suggestion, or something to share? We’d love to hear from you.</p>
+		</div>
+	</section>
+	<section class="section">
+		<div class="container contact-layout">
+			<div class="contact-copy">
+				<SectionTitle eyebrow="Contact KS7-7A" title="Let’s start a conversation." description="The official HOA email address and community social links will be added here once confirmed." />
+				<div class="contact-info">
+					<div class="contact-info__item"><span class="contact-icon" aria-hidden="true">✉</span><div><h3>Email</h3><p>Official contact details coming soon.</p></div></div>
+					<div class="contact-info__item"><span class="contact-icon" aria-hidden="true">◎</span><div><h3>Facebook</h3><p>Community page details coming soon.</p></div></div>
+					<div class="contact-info__item"><span class="contact-icon" aria-hidden="true">⌂</span><div><h3>Homeowners association</h3><p>HOA contacts and office information will be posted here.</p></div></div>
+				</div>
+			</div>
+			<div class="contact-card">
+				<p class="eyebrow">A note for neighbors</p>
+				<h2>Have something on your mind?</h2>
+				<p>We’re preparing the community’s official contact channels. In the meantime, check the latest updates or browse the resident resources.</p>
+				<a class="button button--green" href="/news/">Visit the noticeboard <span aria-hidden="true">→</span></a>
+				<div class="contact-card__links"><a href="/residents/">Resident resources</a><a href="/about/">About KS7-7A</a></div>
+			</div>
+		</div>
+	</section>
+</MainLayout>

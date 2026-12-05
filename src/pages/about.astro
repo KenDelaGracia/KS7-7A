@@ -1,0 +1,43 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+---
+
+<MainLayout title="About" description="Learn about KS7-7A and the community values that make it a place to call home.">
+	<section class="page-intro">
+		<div class="container">
+			<p class="eyebrow">Get to know us</p>
+			<h1>About KS7-7A</h1>
+			<p class="page-intro__lead">A neighborhood is shaped by the people who live in it. KS7-7A is a community with room to connect, grow, and feel at home.</p>
+		</div>
+	</section>
+	<section class="section">
+		<div class="container about-story">
+			<div class="about-story__image">
+				<img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=1400&q=85" alt="Homes nestled among trees" loading="lazy" />
+			</div>
+			<div class="about-story__copy">
+				<p class="eyebrow">Our story</p>
+				<h2>A neighborhood shaped by its people.</h2>
+				<p>KS7-7A brings neighbors together through shared spaces, everyday moments, and a common care for the place we call home.</p>
+				<p>This site is a growing home for community updates and useful information. As official details are confirmed, they will be added here.</p>
+			</div>
+		</div>
+	</section>
+	<section class="section section--soft">
+		<div class="container">
+			<SectionTitle eyebrow="What matters to us" title="A good place to live is built together." description="We believe a welcoming neighborhood begins with small, thoughtful acts and grows through shared care." />
+			<div class="value-cards">
+				<article><span aria-hidden="true">01</span><h3>Belonging</h3><p>Make space for neighbors to meet, connect, and feel welcome.</p></article>
+				<article><span aria-hidden="true">02</span><h3>Consideration</h3><p>Look out for one another and care for the places we share.</p></article>
+				<article><span aria-hidden="true">03</span><h3>Community</h3><p>Share useful information and take part in neighborhood life.</p></article>
+			</div>
+		</div>
+	</section>
+	<section class="section">
+		<div class="container about-note">
+			<div><p class="eyebrow">Community leadership</p><h2>Meet the people serving KS7-7A.</h2><p>Official HOA information, officer names, and community history will be published as they are confirmed.</p></div>
+			<a class="button button--green" href="/contact/">Contact the community <span aria-hidden="true">→</span></a>
+		</div>
+	</section>
+</MainLayout>

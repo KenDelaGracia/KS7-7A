@@ -1,0 +1,31 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import NewsCard from '../components/NewsCard.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+---
+
+<MainLayout title="News & announcements" description="Community news, announcements, event information, and important notices for KS7-7A residents.">
+	<section class="page-intro">
+		<div class="container">
+			<p class="eyebrow">Stay in the know</p>
+			<h1>News &amp; announcements</h1>
+			<p class="page-intro__lead">Community updates, event information, and helpful notices—all in one place.</p>
+		</div>
+	</section>
+	<section class="section">
+		<div class="container">
+			<SectionTitle eyebrow="The noticeboard" title="Latest from KS7-7A" description="Official updates will be shared here as information becomes available." />
+			<div class="card-grid card-grid--news">
+				<NewsCard category="Community" date="Community notice" title="Welcome to the KS7-7A community site" excerpt="Use this space to stay connected with your neighbors and find community information." href="/about/" />
+				<NewsCard category="Events" date="Coming soon" title="Community events" excerpt="Details about upcoming gatherings and activities will be posted here once confirmed." href="/contact/" />
+				<NewsCard category="Important notice" date="Coming soon" title="Neighborhood updates" excerpt="Road works, safety notices, and other timely information will be shared on this page." href="/contact/" />
+			</div>
+		</div>
+	</section>
+	<section class="section section--soft">
+		<div class="container notice-cta">
+			<div><p class="eyebrow">Have news to share?</p><h2>Help keep neighbors informed.</h2><p>Reach out to the community team to share an update or ask about submitting a notice.</p></div>
+			<a class="button button--green" href="/contact/">Get in touch <span aria-hidden="true">→</span></a>
+		</div>
+	</section>
+</MainLayout>

@@ -1,0 +1,27 @@
+---
+interface Props {
+	eyebrow: string;
+	title: string;
+	description: string;
+	image: string;
+	imageAlt: string;
+	actionHref?: string;
+	actionLabel?: string;
+}
+
+const { eyebrow, title, description, image, imageAlt, actionHref, actionLabel } = Astro.props;
+---
+
+<section class="hero" style={`--hero-image: url("${image}")`}>
+	<img class="hero__image" src={image} alt={imageAlt} fetchpriority="high" />
+	<div class="hero__shade"></div>
+	<div class="container hero__content">
+		<p class="hero__eyebrow"><span></span>{eyebrow}</p>
+		<h1>{title}</h1>
+		<p class="hero__description">{description}</p>
+		{actionHref && actionLabel && (
+			<a class="button button--light" href={actionHref}>{actionLabel}<span aria-hidden="true">→</span></a>
+		)}
+	</div>
+	<a class="hero__scroll" href="#announcements" aria-label="Scroll to explore"><span></span>Explore</a>
+</section>
